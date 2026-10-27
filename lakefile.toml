@@ -1,7 +1,7 @@
 # One shared Lean workspace, so Mathlib is downloaded once.
 # Each exploration adds a [[lean_lib]] pointing at its own formal/ folder.
 name = "aristoteles"
-defaultTargets = ["GossipStaleness"]
+defaultTargets = ["GossipStaleness", "HashFunctions"]
 
 [[require]]
 name = "mathlib"
@@ -11,3 +11,7 @@ rev = "v4.35.0"
 [[lean_lib]]
 name = "GossipStaleness"
 srcDir = "explorations/gossip-staleness/formal"
+
+[[lean_lib]]
+name = "HashFunctions"
+srcDir = "explorations/hash-functions/formal"
