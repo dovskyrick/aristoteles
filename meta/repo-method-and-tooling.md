@@ -13,3 +13,9 @@
 - **AlphaEvolve/FunSearch-style search**: LLMs evolve programs that produce extremal constructions or tighter constants.
 
 Loop: conjecture, simulate, find a counterexample, prove, formalize.
+
+**House rules** (adopted from the independent LLM-math community; see `llm-math-community-and-methods.md`):
+1. Commit the Lean *statement* with `sorry` before writing the proof.
+2. Run one adversarial critic pass before marking anything ✅.
+3. Log failures in `benchmarks.csv`, not just wins.
+4. Check the literature before calling anything new.

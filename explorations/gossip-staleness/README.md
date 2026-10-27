@@ -10,6 +10,7 @@ How stale can a replica get when updates spread by gossip over an unreliable net
 | Lossy flooding = first-passage percolation (Theorem 2) | ✅ Paper argument, simulation agrees | `sim/fpp_check.py` |
 | Flat edge: staleness ≈ distance when p ≳ 0.65 on grids | 🔎 Matches a known theorem numerically | `notes/03-lossy-flooding.md` |
 | Disjoint-path sharpening, partitions, fanout gossip | ⏳ Next | `notes/03-lossy-flooding.md` |
+| Evolve gossip strategies with the simulator as judge (ADRS-style) | 💡 Idea | `notes/04-who-to-follow-and-what-to-borrow.md` |
 
 **Folders:** `notes/` (ideas and write-ups), `formal/` (Lean, built from the repo root), `exact/` (Storm/PRISM), `sim/` (Monte Carlo).
 
