@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+public section
 
 /-! Smoke test: confirms Lean + Mathlib work. Replace with real lemmas later. -/
 
