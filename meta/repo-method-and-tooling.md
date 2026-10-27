@@ -1,6 +1,6 @@
 # How to Run a Frontier-Math Repo
 
-**Layout:** one folder per problem, each holding `notes.md` (informal ideas), `sim/` (experiments), `formal/` (Lean) and `status.md` (what is proven, what is only conjectured, what failed). Record failures. In LLM-assisted work, dead ends are the most reusable data you have.
+**Layout:** one folder per problem under `explorations/`, each holding `notes/` (informal ideas), `sim/` (experiments), `exact/` (model checking), `formal/` (Lean) and `README.md` (what is proven, what is only conjectured, what failed). Record failures. In LLM-assisted work, dead ends are the most reusable data you have.
 
 **Text or formal?** Both, in stages. Start with prose and simulation. Once a lemma stabilizes, formalize it in **Lean 4 + Mathlib**. LLMs make confident errors in proofs, and Lean is the referee that catches them. Use a **Lean Blueprint** (`leanblueprint`): a LaTeX document that links each informal lemma to its Lean proof and draws the dependency graph, so progress is visible.
 

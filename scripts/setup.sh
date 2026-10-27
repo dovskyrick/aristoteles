@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Installs the toolkit from 03-toolkit.md on a fresh Linux x86-64 machine
+# Installs the toolkit from meta/toolkit.md on a fresh Linux x86-64 machine
 # (e.g. a Claude Code cloud session). Safe to re-run: finished steps are skipped.
 #
 #   bash scripts/setup.sh            # everything
@@ -51,8 +51,8 @@ if [ "${SKIP_LEAN:-0}" != "1" ]; then
       | sh -s -- -y --default-toolchain none
   fi
 
-  # The toolchain version is pinned in formal/lean-toolchain to match Mathlib.
-  TC="$(tr -d '[:space:]' < "$REPO/formal/lean-toolchain")"   # leanprover/lean4:v4.35.0
+  # The toolchain version is pinned in lean-toolchain to match Mathlib.
+  TC="$(tr -d '[:space:]' < "$REPO/lean-toolchain")"   # leanprover/lean4:v4.35.0
   VER="${TC##*:}"                                              # v4.35.0
   TC_DIR="$HOME/.elan/toolchains/$(echo "$TC" | sed 's|/|--|; s|:|---|')"
   if [ ! -x "$TC_DIR/bin/lean" ]; then
@@ -81,7 +81,7 @@ PY
   lean --version
 
   log "Mathlib (prebuilt cache from cache.mathlib.org)"
-  cd "$REPO/formal"
+  cd "$REPO"
   lake exe cache get
   lake build
 fi

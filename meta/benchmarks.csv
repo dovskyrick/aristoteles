@@ -1,0 +1,6 @@
+date,exploration,task,artifact,lines,lemmas,compile_attempts,check_seconds,compute_seconds,total_minutes,outcome
+2026-10-27,gossip-staleness,loss-free flooding n-1 rounds,formal/GossipStaleness/Flooding.lean,73,7,1,1.3,,3.5,proved
+2026-10-27,gossip-staleness,lossy flooding coupling core,formal/GossipStaleness/LossyFlooding.lean,96,8,2,14,,1,proved
+2026-10-27,gossip-staleness,tail bound exact check (Storm),exact/check_bound.py,63,,1,,16,1,bound holds; exact on path
+2026-10-27,gossip-staleness,Monte Carlo vs bound,sim/lossy_flooding.py,71,,1,,17,1,bound ~3x loose with many routes
+2026-10-27,gossip-staleness,FPP reduction + flat edge,sim/fpp_check.py,51,,1,,24,1,matches Durrett-Liggett
