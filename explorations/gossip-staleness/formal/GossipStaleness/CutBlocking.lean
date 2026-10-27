@@ -20,6 +20,15 @@ variable {n : ℕ} (op : ℕ → Fin n → Fin n → Prop) [∀ t, DecidableRel 
 
 theorem informed_subset_of_cut_closed (S : Finset (Fin n)) (hs : s ∈ S) (t : ℕ)
     (hcut : ∀ r < t, ∀ u ∈ S, ∀ v ∉ S, ¬ op r u v) : informed op s t ⊆ S := by
-  sorry
+  induction t with
+  | zero => simpa [informed] using hs
+  | succ t ih =>
+    have ih' := ih (fun r hr => hcut r (by omega))
+    intro v hv
+    simp only [informed, mem_union, mem_filter, mem_univ, true_and] at hv
+    rcases hv with hv | ⟨u, hu, huv⟩
+    · exact ih' hv
+    · by_contra hvS
+      exact hcut t (by omega) u (ih' hu) v hvS huv
 
 end Lossy

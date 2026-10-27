@@ -4,3 +4,8 @@ date,exploration,task,artifact,lines,lemmas,compile_attempts,check_seconds,compu
 2026-10-27,gossip-staleness,tail bound exact check (Storm),exact/check_bound.py,63,,1,,16,1,bound holds; exact on path
 2026-10-27,gossip-staleness,Monte Carlo vs bound,sim/lossy_flooding.py,71,,1,,17,1,bound ~3x loose with many routes
 2026-10-27,gossip-staleness,FPP reduction + flat edge,sim/fpp_check.py,51,,1,,24,1,matches Durrett-Liggett
+2026-10-27,gossip-staleness,cut-blocking lemma (Lean),formal/GossipStaleness/CutBlocking.lean,34,1,1,17,,2,proved
+2026-10-27,hash-functions,jump hash minimal disruption + uniformity (Lean),formal/HashFunctions/JumpHash.lean,59,5,1,17,,3,proved first try
+2026-10-27,hash-functions,stating theorems with sorry (rebuild after @[expose]),lakefile + 3 files,,,1,510,,9,surprise: 510 s rebuild
+2026-10-27,gossip-staleness,min-cut tail rate exact check,exact/min_cut_rate.py,79,,1,,1.9,3,bounds hold t=1..60
+2026-10-27,hash-functions,jump/HRW/staleness simulation,sim/replica_groups.py,84,,1,,12,3,all match theory

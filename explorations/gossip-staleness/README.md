@@ -8,6 +8,7 @@ How stale can a replica get when updates spread by gossip over an unreliable net
 | Lossy flooding: deterministic coupling core | ✅ Lean-verified | `formal/GossipStaleness/LossyFlooding.lean` |
 | Lossy flooding tail bound (Theorem 1) | ✅ Paper proof, exact check with Storm | `notes/03-lossy-flooding.md`, `exact/` |
 | Lossy flooding = first-passage percolation (Theorem 2) | ✅ Paper argument, simulation agrees | `sim/fpp_check.py` |
+| Theorem 3: staleness tail decays at rate λ(s,v)·log(1/q), min cut × log(1/q) | ✅ Lean (cut lemma) + paper + exact check to t = 60 | `notes/05-min-cut-tail.md`, `exact/min_cut_rate.py` |
 | Flat edge: staleness ≈ distance when p ≳ 0.65 on grids | 🔎 Matches a known theorem numerically | `notes/03-lossy-flooding.md` |
 | Disjoint-path sharpening, partitions, fanout gossip | ⏳ Next | `notes/03-lossy-flooding.md` |
 | Evolve gossip strategies with the simulator as judge (ADRS-style) | 💡 Idea | `notes/04-who-to-follow-and-what-to-borrow.md` |
