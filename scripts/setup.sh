@@ -19,7 +19,7 @@ log() { printf '\n==> %s\n' "$*"; }
 # --- Python: simulation, SMT solvers, Storm -------------------------------
 log "Python packages"
 pip install -q --disable-pip-version-check \
-  networkx numpy scipy matplotlib z3-solver cvc5 stormpy zstandard
+  networkx numpy scipy matplotlib z3-solver cvc5 stormpy zstandard python-sat galois
 
 # --- TLA+ (TLC model checker, needs Java) ---------------------------------
 log "TLA+ $TLA_VERSION"

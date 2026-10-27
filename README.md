@@ -6,6 +6,7 @@ Personal mathematical exploration, done with Claude and machine-checked where po
 
 - **`explorations/`**: one folder per topic, each self-contained (notes, Lean, model checking, simulation).
   - [`gossip-staleness/`](explorations/gossip-staleness/README.md): staleness of gossip replication as percolation.
+  - [`hash-functions/`](explorations/hash-functions/README.md): 2026 state of the art and an 8-week roadmap (consistent hashing, open addressing, SAT throughput).
 - **`meta/`**: how we work: method, toolkit, what runs in Claude's sandbox, throughput, benchmarks, the LLM-math community, latent-space gap finding.
 - **`scripts/setup.sh`**: installs every tool on a fresh machine (about 3 min the first time, 15 s after).
 - **`lakefile.toml`**: one shared Lean + Mathlib workspace. Each exploration registers its `formal/` folder as a library.
