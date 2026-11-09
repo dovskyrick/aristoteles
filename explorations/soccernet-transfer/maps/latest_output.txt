@@ -1,0 +1,38 @@
+niche                                       sim   opp  P(top5)   powered by
+Coaching 'player's-eye view' decisions     0.88  0.70     0.89   NVS, anticipation
+Referee training: any-angle replays/VR     0.88  0.69     0.80   novel view synthesis
+Audio description for blind fans           1.00  0.69     0.72   captioning, VQA, anticipation
+Futsal / handball / field hockey           0.88  0.67     0.64   GSR, spotting, SynLoc
+Scouting in under-covered regions          0.90  0.66     0.59   GSR, jersey ID
+Disciplinary/appeals video evidence        0.82  0.64     0.38   skeletal-light, VQA
+Livestock behaviour / lameness             0.58  0.63     0.14   tracking, pose (far)
+Lower-league betting-integrity signals     0.94  0.62     0.25   spotting, anticipation
+Grassroots football auto-analysis          0.94  0.57     0.24   GSR, spotting
+Lower-league 'VAR-lite' review assist      0.88  0.56     0.10   SynLoc, skeletal-light
+Warehouse safety near-miss spotting        0.66  0.54     0.08   tracking, anticipation
+Youth injury-risk biomechanics             0.58  0.54     0.01   skeletal-light
+Airport apron turnaround events            0.74  0.50     0.07   spotting, tracking
+Gymnastics / martial-arts judging aid      0.52  0.48     0.00   skeletal-light, spotting
+Stadium crowd-safety analytics             0.56  0.45     0.00   tracking
+Media/broadcast event data (incumbent)     1.00  0.40     0.08   all
+School PE skill assessment                 0.72  0.40     0.00   pose, spotting
+Surgical phase spotting                    0.40  0.32     0.01   spotting (far)
+
+Map: x = structural similarity (feasibility), y = sqrt(value x open) (prize, rescaled min to max)
+high |                               L                        
+     |                                             F          
+     |                      R                         *  H   C
+     |                               G                A       
+     |                                                        
+     |                              O         M       DE      
+     |                            N       K  Q                
+     |                                                        
+     |                                                        
+     |                                                        
+     |                                                        
+     |                                                   I    
+     |                                                        
+low  |                                                       P
+     +--------------------------------------------------------
+      far from soccer                    soccer-like
+  A=Coaching 'player's-eye view' decisions; B=Referee training: any-angle replays/VR; C=Audio description for blind fans; D=Futsal / handball / field hockey; E=Scouting in under-covered regions; F=Disciplinary/appeals video evidence; G=Livestock behaviour / lameness; H=Lower-league betting-integrity signals; I=Grassroots football auto-analysis; J=Lower-league 'VAR-lite' review assist; K=Warehouse safety near-miss spotting; L=Youth injury-risk biomechanics; M=Airport apron turnaround events; N=Gymnastics / martial-arts judging aid; O=Stadium crowd-safety analytics; P=Media/broadcast event data (incumbent); Q=School PE skill assessment; R=Surgical phase spotting
